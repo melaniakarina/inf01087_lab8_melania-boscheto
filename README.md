@@ -1,8 +1,9 @@
 # Laboratório 8 – Uso de LLMs na Computação
 Laboratório 8 da disciplina de Introdução a Ciência da Computação
+
 Aluna: Melania Boscheto
 
-Descrição da atividade
+Descrição da atividade:
 
 Este repositório contém o relatório desenvolvido para o Laboratório 8, cujo objetivo é explorar o uso de LLMs como ferramentas de apoio ao aprendizado.
 
