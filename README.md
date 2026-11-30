@@ -11,6 +11,7 @@ relatorio.pdf: relatório completo da atividade.
 prompts.txt: registro dos prompts utilizados.
 
 AI Usage Statement
+
 Este trabalho utilizou a IA generativa Perplexity para auxiliar na geração de explicações e exemplos de código.
 Todos os prompts utilizados estão documentados em prompts.txt. 
 As respostas foram revisadas, testadas e verificadas pelo autora antes de serem incluídas no relatório.
