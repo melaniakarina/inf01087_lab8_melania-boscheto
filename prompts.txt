@@ -1,0 +1,17 @@
+LABORATÓRIO 8 – REGISTRO DE PROMPTS
+
+Aluna: Melania Boscheto Ferramenta: Perplexity Data: 29/11/2026 Versão: Gratuita, com acesso à internet.
+
+PARTE 2 – EXPLICAÇÃO CONCEITUAL
+
+Prompt 1: "explique o que é computabilidade"
+
+Prompt 2: "Sou estudante do primeiro semestre de ciência da computação e gostaria de explicar o que é computabilidade para uma amiga que não entende sobre o assunto. Explique em portugues com uma analogia do dia a dia, um exemplo de programa computável e outro não computável com comentários a cada linha e a saída esperada, e por fim dê dicas para sempre saber quando o programa é computável."
+
+PARTE 3 – GERAÇÃO DE CÓDIGO
+
+Prompt 3: "Crie um programa que receba três notas de um estudante, calcule a média e informe se ele foi aprovado ou reprovado. Considere que a média mínima para aprovação é 7.0. Explique o funcionamento do código com comentários e apresente exemplos de testes e suas saídas."
+
+PARTE 4 – MELHORANDO O PROMPT
+
+Prompt 4: "Crie um programa em C que receba três notas de um estudante, calcule a média e informe se ele foi aprovado ou reprovado. Considere que a média mínima para aprovação é 7.0, se receber um caractere ou uma nota maior que 10 ou menor que 0, devolva nota inválida. Explique o funcionamento do código com comentários com um nível de explicação aprofundado. Apresente exemplos de entradas e saídas."
